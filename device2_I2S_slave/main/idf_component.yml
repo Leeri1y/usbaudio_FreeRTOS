@@ -1,0 +1,5 @@
+# 从机 device2_I2S_slave/main/idf_component.yml
+dependencies:
+  idf: ">=5.0"
+  usb_host_uac:
+    version: "1.3.*"    # ← 从 1.2.* 改为 1.3.*
